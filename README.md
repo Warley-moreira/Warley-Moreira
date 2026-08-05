@@ -15,34 +15,34 @@ atualmento venho criando pequenos projetos para aprimorar meu conhecimento e evo
 - 🚀 Desenvolvendo projetos para evoluir minhas habilidades.
 - 🎯 Objetivo: conquistar minha primeira oportunidade como Desenvolvedor Front-end.
 
----
-
 ## 🚀 Projetos em Destaque
 
 <table>
 <tr>
 
 <td width="50%">
-<h3 align="center" style="color: green">Portfólio</h3>
+<h3 align="center">Portfólio</h3>
 
 <p align="center">
-Projeto desenvolvido para apresentar minhas habilidades, tecnologias e projetos.
-<br>
-<a href="https://github.com/Warley-moreira/Portifolio-Warley">
-<img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
+Meu portfólio pessoal desenvolvido para apresentar minhas habilidades, tecnologias e projetos.
+<br><br>
+
+<a href="https://warley-moreira.github.io/meu-portifolio/" target="_blank">
+<img src="https://img.shields.io/badge/Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </p>
 </td>
 
 <td width="50%">
-<h3 align="center">Conversor de Moedas</h3>
+<h3 align="center">Jokenpô</h3>
 
 <p align="center">
-Aplicação para conversão de moedas utilizando JavaScript.
+Jogo de Pedra, Papel e Tesoura desenvolvido com HTML, CSS e JavaScript.
+<br><br>
 
-<a href="https://github.com/Warley-moreira/NOME-DO-REPOSITORIO">
-<img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://warley-moreira.github.io/jokenp-/" target="_blank">
+<img src="https://img.shields.io/badge/Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </p>
@@ -57,9 +57,10 @@ Aplicação para conversão de moedas utilizando JavaScript.
 
 <p align="center">
 Calculadora desenvolvida com HTML, CSS e JavaScript.
+<br><br>
 
-<a href="https://github.com/Warley-moreira/NOME-DO-REPOSITORIO">
-<img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://warley-moreira.github.io/Calculado-simples/" target="_blank">
+<img src="https://img.shields.io/badge/Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </p>
@@ -69,10 +70,11 @@ Calculadora desenvolvida com HTML, CSS e JavaScript.
 <h3 align="center">DevBurger</h3>
 
 <p align="center">
-Projeto para prática de JavaScript utilizando map, filter e reduce.
+Projeto desenvolvido para praticar JavaScript utilizando os métodos <strong>map</strong>, <strong>filter</strong> e <strong>reduce</strong>.
+<br><br>
 
-<a href="https://github.com/Warley-moreira/NOME-DO-REPOSITORIO">
-<img src="https://warley-moreira.github.io/Dev-Burger/>](https://warley-moreira.github.io/Dev-Burger/")
+<a href="https://warley-moreira.github.io/Dev-Burger/" target="_blank">
+<img src="https://img.shields.io/badge/Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </p>

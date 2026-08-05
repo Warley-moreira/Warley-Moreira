@@ -71,7 +71,7 @@ Calculadora desenvolvida com HTML, CSS e JavaScript.
 <p align="center">
 Projeto para prática de JavaScript utilizando map, filter e reduce.
 
-<a href="https://github.com/Warley-moreira/Dev-Burger">
+<a href="https://github.com/Warley-moreira/NOME-DO-REPOSITORIO">
 <img src="https://warley-moreira.github.io/Dev-Burger/>](https://warley-moreira.github.io/Dev-Burger/")
 </a>
 

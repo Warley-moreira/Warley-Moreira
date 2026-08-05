@@ -11,7 +11,7 @@ atualmento venho criando pequenos projetos para aprimorar meu conhecimento e evo
 ## 👨‍💻 Sobre mim
 
 - 💡 Apaixonado por tecnologia e desenvolvimento web.
-- 👨‍💻 Desenvolvedor HTML, CSS e JavaScript.
+- 👨‍💻 Desenvolvedor Front End.
 - 🚀 Desenvolvendo projetos para evoluir minhas habilidades.
 - 🎯 Objetivo: conquistar minha primeira oportunidade como Desenvolvedor Front-end.
 
